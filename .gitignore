@@ -1,0 +1,10 @@
+/OS4.docx
+~$*.docx
+*.o
+*.a
+/src
+/psum
+/parallel_sum
+/parallel_min_max
+/process_memory
+/zombie_demo
