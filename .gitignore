@@ -1,0 +1,8 @@
+~$*
+*.o
+*.a
+psum
+parallel_sum
+parallel_min_max
+process_memory
+zombie_demo
